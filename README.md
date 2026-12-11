@@ -11,7 +11,7 @@
 ### About me
 - 📱 3 years building the **idefix** e-commerce app (1M+ downloads on Google Play) with Flutter
 - 🧭 Former **team lead** at TIRPORT: React, TypeScript, .NET, CI/CD
-- 🖥️ Running servers on **AWS and on-premises**: setup, deployment, security
+- 🖥️ Running servers on **AWS and VPS**: setup, deployment, security
 - 🤖 Working with **LLM agents** and AI-assisted development workflows
 - 🎓 M.Sc. Computer Engineering student at Selçuk University
 
@@ -25,7 +25,7 @@
 **Data & DevOps**<br>
 <img src="https://skillicons.dev/icons?i=postgres,redis,docker,kubernetes,aws,githubactions,linux,grafana,prometheus,cloudflare" alt="PostgreSQL, Redis, Docker, Kubernetes, AWS, GitHub Actions, Linux, Grafana, Prometheus, Cloudflare">
 
-### What I'm building
+### Projects
 | Project | What it is | Stack |
 |---|---|---|
 | **Diyetik** | B2B SaaS CRM for dietitians (pilot, private) | NestJS · PostgreSQL · Flutter · Next.js |

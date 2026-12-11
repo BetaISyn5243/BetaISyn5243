@@ -22,13 +22,19 @@
 **Web & back-end**<br>
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,nestjs,cs,dotnet,py,go" alt="TypeScript, React, Next.js, Tailwind, Node.js, NestJS, C#, .NET, Python, Go">
 
+**LLM apps**<br>
+LangChain · LangGraph · RAG with pgvector
+
 **Data & DevOps**<br>
 <img src="https://skillicons.dev/icons?i=postgres,redis,docker,kubernetes,aws,githubactions,linux,grafana,prometheus,cloudflare" alt="PostgreSQL, Redis, Docker, Kubernetes, AWS, GitHub Actions, Linux, Grafana, Prometheus, Cloudflare">
 
 ### Projects
 | Project | What it is | Stack |
 |---|---|---|
+| **[rag-assistant](https://github.com/BetaISyn5243/rag-assistant)** | Cited answers over your own documents | Python · LangChain · pgvector · FastAPI |
+| **[jobfit-agent](https://github.com/BetaISyn5243/jobfit-agent)** | CV to job-posting matching with a no-invention guard | Python · LangGraph · FastAPI |
 | **Diyetik** | B2B SaaS CRM for dietitians (pilot, private) | NestJS · PostgreSQL · Flutter · Next.js |
+| **[homelab-k3s](https://github.com/BetaISyn5243/homelab-k3s)** | GitOps, CI, single sign-on and monitoring on K3s | K3s · Argo CD · Traefik · Prometheus |
 | **[m908ctl](https://github.com/BetaISyn5243/m908ctl)** | Linux terminal app for a gaming mouse's onboard memory | Go |
-| **Homelab** | Self-hosted cluster with ingress, VPN and TLS | K3s · Traefik · Tailscale |
-| **Split keyboard** | Wireless 3D-printed ergonomic keyboard (private) | Zephyr · ZMK · nRF52840 |
+| **[cosmos-keyboard](https://github.com/BetaISyn5243/cosmos-keyboard)** | Firmware for a wireless 3D-printed split keyboard | Zephyr · ZMK · nRF52840 |
+| **[kovan-node](https://github.com/BetaISyn5243/kovan-node)** | Beehive scale and sensor network | C · ESP-IDF · ESP-NOW |
